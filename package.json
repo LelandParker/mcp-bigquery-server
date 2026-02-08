@@ -21,7 +21,7 @@
   "dependencies": {
     "@ergut/mcp-bigquery-server": "^1.0.1",
     "@google-cloud/bigquery": "^7.3.0",
-    "@modelcontextprotocol/sdk": "0.6.0"
+    "@modelcontextprotocol/sdk": "1.26.0"
   },
   "devDependencies": {
     "shx": "^0.3.4",
